@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Mi Web App</h1>
+    <p class="sub">Lista de tareas · se guarda en tu navegador</p>
+    <form id="form">
+      <input id="input" type="text" placeholder="Escribe una tarea..." autocomplete="off" required>
+      <button type="submit">Añadir</button>
+    </form>
+    <ul id="lista"></ul>
+    <p id="contador" class="sub"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
